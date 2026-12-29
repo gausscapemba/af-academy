@@ -1,0 +1,94 @@
+{
+  "af-academia-unsplash-classroom-1024x682.jpg": {
+    "title": "Equipa a colaborar em torno de um computador portátil",
+    "creator": "Iwaria Inc.",
+    "source": "https://images.unsplash.com/photo-1655720357872-ce227e4164ba",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "informatica.jpg": {
+    "title": "AF Academia classroom photo",
+    "source": "Existing WordPress media asset: wp-content/uploads/2026/11/formacao3-768x431.jpg",
+    "license": "Existing site asset; not part of the Unsplash selection"
+  },
+  "compliance.jpg": {
+    "title": "Retrato de profissional em contexto executivo",
+    "source": "https://images.unsplash.com/photo-1563132337-f159f484226c",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "administracao.jpg": {
+    "title": "Profissional a trabalhar num computador portátil",
+    "creator": "Daniel Thomas",
+    "source": "https://images.unsplash.com/photo-1604933762021-54a5858c9832",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "atendimento.jpg": {
+    "title": "Profissional a trabalhar ao computador",
+    "creator": "Joyce Busola",
+    "source": "https://images.unsplash.com/photo-1615891081220-9116de3e1afd",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "recursos-humanos.jpg": {
+    "title": "Equipa em reunião de trabalho",
+    "creator": "Christina Morillo, WOCinTech",
+    "source": "https://images.unsplash.com/photo-1573164574511-73c773193279",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "gestao-financeira.jpg": {
+    "title": "Profissional a usar cartão bancário e telemóvel",
+    "source": "https://images.unsplash.com/photo-1758876202430-a0595cf17d3e",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "autocad.jpg": {
+    "title": "Engenheiro de capacete em ambiente de obra",
+    "creator": "Emmanuel Ikwuegbu",
+    "source": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "construcao-civil.jpg": {
+    "title": "Trabalhadores a erguer uma estrutura de construção",
+    "creator": "E. Diop",
+    "source": "https://images.unsplash.com/photo-1668609268461-4f6a15269ff1",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "energia-solar.jpg": {
+    "title": "Técnico de campo com equipamento de segurança",
+    "creator": "Its Adonis",
+    "source": "https://unsplash.com/photos/a-man-wearing-a-safety-vest-and-a-hat-I48jF2osWgc",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "informatica-nuvem.jpg": {
+    "title": "Profissionais a colaborar em computadores",
+    "creator": "Christina Morillo, WOCinTech",
+    "source": "https://images.unsplash.com/photo-1531482615713-2afd69097998",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "ia-machine-learning.webp": {
+    "title": "Profissional a trabalhar num computador portátil",
+    "source": "https://images.unsplash.com/photo-1593698054469-2bb6fdf4b512",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "mecanica-industrial.webp": {
+    "title": "Profissional a trabalhar com estrutura metálica numa oficina",
+    "creator": "Spencer Davis",
+    "source": "https://unsplash.com/photos/person-measuring-metal-frame-in-workshop-QTKwYmMumfk",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "soldadura-industrial.jpg": {
+    "title": "Profissional com proteção a trabalhar junto a uma peça metálica",
+    "source": "https://images.unsplash.com/photo-1647694394520-957504d95b9c",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  }
+}

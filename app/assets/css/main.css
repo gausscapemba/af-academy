@@ -1,0 +1,1376 @@
+/*
+Theme Name: AF Academia
+Description: Tema filho da AF Academia baseado na identidade visual Aurea & Fonseca.
+Author: Aurea & Fonseca
+Template: twentytwentyfive
+Version: 2.0.0
+Text Domain: af-academia
+*/
+
+:root {
+  --wp--preset--spacing--40: 24px;
+  --wp--preset--spacing--60: 48px;
+  --af-laranja: #E85C04;
+  --af-laranja-texto: #BA4A03;
+  --af-laranja-hover: #F57320;
+  --af-marinho: #01173D;
+  --af-azul: #002E6B;
+  --af-ceu: #C5DDF7;
+  --af-dourado: #C39844;
+  --af-preto: #111211;
+  --af-cinza: #F2F4F8;
+  --af-branco: #FFFFFF;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-shell > main {
+  flex: 1;
+}
+
+header {
+  position: relative;
+  z-index: 20;
+  background: var(--af-branco);
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 8px 24px rgba(1, 23, 61, 0.08);
+}
+
+.af-header-inner {
+  width: min(1340px, calc(100% - 48px));
+  min-height: 96px;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.af-header-inner > a {
+  display: inline-flex;
+  flex: 0 0 auto;
+}
+
+.af-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 18px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+}
+
+.af-navigation a {
+  color: var(--af-marinho);
+  text-decoration: none;
+}
+
+.af-navigation a.router-link-active {
+  color: var(--af-laranja-texto);
+}
+
+#cursos,
+#sobre-nos,
+#beneficios,
+#contactos {
+  scroll-margin-top: 24px;
+}
+
+body,
+.wp-site-blocks {
+  color: var(--af-preto);
+  background: var(--af-branco);
+  font-family: "Poppins", sans-serif;
+  line-height: 1.65;
+}
+
+.af-page-main {
+  width: min(1100px, calc(100vw - 48px));
+  margin: clamp(36px, 5vw, 64px) auto;
+}
+
+.af-page-main > .wp-block-post-title {
+  margin: 0 0 24px;
+}
+
+.af-page-main > .wp-block-post-content {
+  width: 100%;
+  max-width: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+.wp-block-heading {
+  color: var(--af-marinho);
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+h1,
+h2 {
+  text-transform: uppercase;
+}
+
+a {
+  color: var(--af-laranja-texto);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.18em;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--af-laranja-hover);
+}
+
+.wp-block-navigation {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+}
+
+.wp-block-navigation a {
+  color: var(--af-marinho);
+  text-decoration: none;
+}
+
+.wp-block-navigation a:hover,
+.wp-block-navigation a:focus-visible {
+  color: var(--af-laranja-texto);
+}
+
+header .has-af-branco-background-color .wp-block-navigation .wp-block-navigation-item__content {
+  color: var(--af-marinho);
+}
+
+header .has-af-branco-background-color .wp-block-navigation .wp-block-navigation-item__content:hover,
+header .has-af-branco-background-color .wp-block-navigation .wp-block-navigation-item__content:focus-visible {
+  color: var(--af-laranja-texto);
+}
+
+.wp-block-cover {
+  position: relative;
+  min-height: 470px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: var(--af-marinho);
+}
+
+.wp-block-cover__image-background {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.42;
+}
+
+.wp-block-cover__inner-container {
+  position: relative;
+  z-index: 1;
+  width: min(1100px, calc(100% - 48px));
+  text-align: center;
+}
+
+.wp-block-cover__inner-container p {
+  font-size: 1.12rem;
+}
+
+.wp-block-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.wp-block-cover__inner-container h1,
+.wp-block-cover__inner-container h2,
+.wp-block-cover__inner-container h3,
+.wp-block-cover__inner-container p {
+  color: var(--af-branco);
+}
+
+.wp-block-cover__inner-container h1 {
+  text-transform: none;
+}
+
+.wp-block-cover__inner-container h1 span,
+.wp-block-cover__inner-container h2 span,
+.wp-block-cover__inner-container h3 span {
+  color: var(--af-laranja);
+}
+
+.wp-block-button__link,
+.wp-element-button {
+  min-height: 48px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--af-laranja);
+  color: var(--af-marinho);
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+  padding: 14px 28px;
+  text-decoration: none;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.wp-block-button__link:hover,
+.wp-block-button__link:focus-visible,
+.wp-element-button:hover,
+.wp-element-button:focus-visible {
+  background: var(--af-laranja-hover);
+  color: var(--af-marinho);
+  transform: translateY(-1px);
+}
+
+header > .wp-block-group.has-af-branco-background-color {
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 8px 24px rgba(1, 23, 61, 0.08);
+}
+
+.wp-block-separator {
+  border-color: var(--af-ceu);
+}
+
+.wp-block-site-logo img,
+.custom-logo {
+  height: auto;
+  max-height: 96px;
+  width: auto;
+}
+
+.wp-block-template-part header .wp-block-image img,
+.wp-block-template-part header .custom-logo,
+header .wp-block-image img {
+  width: 220px;
+  max-width: 220px;
+  max-height: 96px;
+  height: auto;
+}
+
+.wp-block-template-part footer .wp-block-image img,
+footer .wp-block-image img {
+  width: 220px;
+  max-width: 220px;
+  max-height: 96px;
+  height: auto;
+}
+
+footer,
+.wp-block-template-part footer,
+footer.wp-block-template-part {
+  background: var(--af-marinho);
+  color: var(--af-branco);
+}
+
+footer a,
+.wp-block-template-part footer a {
+  color: var(--af-branco);
+}
+
+.wp-block-template-part header .has-af-marinho-background-color a,
+header .has-af-marinho-background-color a {
+  color: var(--af-branco);
+  text-decoration: none;
+}
+
+.wp-block-template-part header .has-af-marinho-background-color a:hover,
+.wp-block-template-part header .has-af-marinho-background-color a:focus-visible,
+header .has-af-marinho-background-color a:hover,
+header .has-af-marinho-background-color a:focus-visible {
+  color: var(--af-laranja-hover);
+}
+
+footer h1,
+footer h2,
+footer h3,
+footer h4,
+footer p,
+.wp-block-template-part footer h1,
+.wp-block-template-part footer h2,
+.wp-block-template-part footer h3,
+.wp-block-template-part footer p {
+  color: var(--af-branco);
+}
+
+.af-footer,
+.af-footer * {
+  box-sizing: border-box;
+}
+
+.af-footer {
+  width: 100%;
+  background: var(--af-marinho);
+  color: var(--af-branco);
+}
+
+.af-footer__inner {
+  width: min(1340px, 100%);
+  margin-inline: auto;
+  padding: 56px var(--wp--preset--spacing--40) 48px;
+  display: grid;
+  grid-template-columns: 1.4fr 0.7fr 1fr;
+  gap: 48px;
+}
+
+.af-footer h3 {
+  margin: 0 0 18px;
+  color: var(--af-branco);
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.af-footer__brand p {
+  max-width: 320px;
+  margin: 6px 0 0;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.af-footer__logo {
+  display: inline-flex;
+  text-decoration: none;
+}
+
+.af-footer__logo img {
+  width: 280px;
+  max-width: 280px;
+  height: auto;
+}
+
+.wp-block-template-part header .wp-block-image img.af-header-full-logo,
+header .wp-block-image img.af-header-full-logo {
+  width: 260px;
+  max-width: 260px;
+  max-height: none;
+  height: auto;
+}
+
+.af-footer__links ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.af-footer__links li + li {
+  margin-top: 9px;
+}
+
+.af-footer a {
+  color: var(--af-branco);
+  text-decoration: none;
+}
+
+.af-footer a:hover,
+.af-footer a:focus-visible {
+  color: var(--af-laranja-hover);
+}
+
+.af-footer__location {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  line-height: 1.55;
+}
+
+.af-whatsapp-float {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 9999;
+  width: 58px;
+  height: 58px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #25d366;
+  color: var(--af-branco);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.af-whatsapp-float:hover,
+.af-whatsapp-float:focus-visible {
+  background: #1fb85a;
+  color: var(--af-branco);
+  transform: scale(1.06);
+}
+
+.af-whatsapp-float svg {
+  width: 30px;
+  height: 30px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.af-footer__address {
+  display: block;
+}
+
+.af-footer__address strong {
+  color: var(--af-branco);
+}
+
+.af-footer__icon {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
+  margin-top: 2px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.af-footer__bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  text-align: center;
+  padding: 18px var(--wp--preset--spacing--40);
+}
+
+.af-footer__bottom p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.875rem;
+}
+
+.af-course-grid {
+  display: grid;
+  align-items: start;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-block: 28px 48px;
+}
+
+.af-course-areas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-block: 20px 36px;
+}
+
+.af-course-areas a,
+.af-course-areas button {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid #e3e8ef;
+  border-radius: 8px;
+  background: var(--af-cinza);
+  color: var(--af-marinho);
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.af-course-areas a:hover,
+.af-course-areas a:focus-visible,
+.af-course-areas button:hover,
+.af-course-areas button:focus-visible,
+.af-course-areas button[aria-pressed="true"] {
+  background: var(--af-laranja);
+  color: var(--af-marinho);
+}
+
+.af-course-filter-status {
+  margin: 8px 0 20px;
+  color: var(--af-marinho);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.af-course-show-more {
+  display: block;
+  min-height: 46px;
+  margin: -20px auto 48px;
+  padding: 10px 20px;
+  border: 1px solid var(--af-laranja);
+  border-radius: 8px;
+  background: var(--af-cinza);
+  color: var(--af-marinho);
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.af-course-show-more:hover,
+.af-course-show-more:focus-visible {
+  background: var(--af-laranja);
+  color: var(--af-marinho);
+}
+
+.af-course-show-more[hidden] {
+  display: none;
+}
+
+.af-course-grid--catalog > .af-course-card[hidden] {
+  display: none;
+}
+
+.af-course-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid #e3e8ef;
+  border-top: 4px solid var(--af-laranja);
+  border-radius: 12px;
+  background: var(--af-branco);
+  box-shadow: 0 8px 24px rgba(1, 23, 61, 0.08);
+}
+
+.af-course-card__media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  margin: 0;
+  overflow: hidden;
+  background: var(--af-cinza);
+}
+
+.af-course-card__media::after {
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(transparent, rgba(1, 23, 61, 0.55));
+  content: "";
+  pointer-events: none;
+}
+
+.af-course-card__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.af-course-card__price-badge {
+  position: absolute;
+  z-index: 1;
+  bottom: 12px;
+  left: 12px;
+  padding: 8px 11px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+  background: var(--af-laranja);
+  color: var(--af-marinho);
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 800;
+  line-height: 1.2;
+  box-shadow: 0 2px 8px rgba(1, 23, 61, 0.18);
+}
+
+.af-course-card__price-badge[hidden] {
+  display: none;
+}
+
+.af-course-card__eyebrow {
+  margin: 0 0 8px;
+  color: var(--af-laranja-texto);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.af-course-card h3 {
+  margin: 0;
+  padding: 18px 22px 8px;
+  font-size: 1.2rem;
+}
+
+.af-course-card__quick-facts {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0 22px 10px;
+}
+
+.af-course-card__quick-facts > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: var(--af-cinza);
+}
+
+.af-course-card__quick-facts > div[hidden] {
+  display: none;
+}
+
+.af-course-card__quick-facts dt {
+  flex: 0 0 auto;
+  color: var(--af-marinho);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.af-course-card__quick-facts dd {
+  max-width: 65%;
+  margin: 0;
+  color: var(--af-marinho);
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.af-course-modal__body .af-course-detail__facts {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0 0 18px;
+}
+
+.af-course-modal__body .af-course-detail__facts > div {
+  padding: 8px;
+}
+
+.af-course-modal__body .af-course-detail__facts dt {
+  font-size: 0.7rem;
+}
+
+.af-course-modal__body .af-course-detail__facts dd {
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+}
+
+.af-course-modal__body .af-course-detail__body {
+  padding: 0 20px 18px;
+}
+
+.af-course-card__detail-actions .af-course-card__cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 0;
+}
+
+.af-course-card > p:not(.af-course-card__eyebrow) {
+  margin: 0 0 14px;
+}
+
+.af-course-card ul {
+  flex: 1;
+  margin: 0 0 16px;
+  padding-left: 20px;
+}
+
+.af-course-card li + li {
+  margin-top: 6px;
+}
+
+.af-course-card__note {
+  margin: 0 0 14px !important;
+  padding-top: 14px;
+  border-top: 1px solid #e3e8ef;
+  color: var(--af-marinho);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.af-course-card__cta {
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: var(--af-laranja);
+  color: var(--af-marinho);
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.af-course-card__cta:hover,
+.af-course-card__cta:focus-visible {
+  background: var(--af-laranja-hover);
+  color: var(--af-marinho);
+  transform: translateY(-1px);
+}
+
+.af-course-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 0;
+  padding: 0 22px 22px;
+}
+
+.af-course-card__actions .af-course-card__cta {
+  margin-top: 0;
+}
+
+.af-course-modal {
+  width: min(680px, calc(100% - 32px));
+  max-width: 680px;
+  max-height: 88vh;
+  padding: 0;
+  border: 1px solid #e3e8ef;
+  border-radius: 16px;
+  background: var(--af-branco);
+  color: var(--af-marinho);
+  box-shadow: 0 20px 60px rgba(1, 23, 61, 0.24);
+}
+
+.af-course-modal::backdrop {
+  background: rgba(1, 23, 61, 0.68);
+}
+
+.af-course-modal__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+  border-bottom: 1px solid #e3e8ef;
+}
+
+.af-course-modal__title {
+  margin: 0;
+  padding: 0;
+  font-size: 1.2rem;
+  line-height: 1.35;
+}
+
+.af-course-modal__close {
+  flex: 0 0 auto;
+  min-height: 40px;
+  padding: 0 12px;
+  border: 1px solid #e3e8ef;
+  border-radius: 6px;
+  background: var(--af-cinza);
+  color: var(--af-marinho);
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.af-course-modal__close:hover,
+.af-course-modal__close:focus-visible {
+  background: var(--af-laranja);
+}
+
+.af-course-modal__body {
+  max-height: calc(88vh - 220px);
+  overflow-y: auto;
+  padding: 20px 24px 24px;
+}
+
+.af-course-modal__footer {
+  padding: 12px 24px 20px;
+  border-top: 1px solid #e3e8ef;
+}
+
+.af-course-modal__footer .af-course-card__detail-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0;
+}
+
+.af-course-card__more {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--af-marinho);
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+.af-course-card__more:hover,
+.af-course-card__more:focus-visible {
+  color: var(--af-laranja-texto);
+}
+
+@media (max-width: 600px) {
+  .af-course-modal__header {
+    gap: 10px;
+    padding: 16px;
+  }
+
+  .af-course-modal__title {
+    font-size: 1.05rem;
+  }
+
+  .af-course-modal__body {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  .af-course-modal__footer {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .af-course-modal__body .af-course-detail__facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.af-course-details > p {
+  max-width: 76ch;
+}
+
+.af-course-details__intro {
+  margin-bottom: 24px;
+}
+
+.af-course-details__heading {
+  margin-block: 0 16px;
+}
+
+.af-course-details__list {
+  display: grid;
+  gap: 14px;
+}
+
+.af-course-detail {
+  overflow: hidden;
+  border: 1px solid #e3e8ef;
+  border-radius: 12px;
+  background: var(--af-branco);
+  box-shadow: 0 8px 24px rgba(1, 23, 61, 0.06);
+}
+
+.af-course-detail > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 64px;
+  padding: 16px 20px;
+  color: var(--af-marinho);
+  cursor: pointer;
+  list-style: none;
+}
+
+.af-course-detail > summary::-webkit-details-marker {
+  display: none;
+}
+
+.af-course-detail > summary::after {
+  content: "+";
+  flex: 0 0 auto;
+  color: var(--af-laranja-texto);
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.af-course-detail[open] > summary::after {
+  content: "-";
+}
+
+.af-course-detail__title {
+  margin: 0;
+}
+
+.af-course-detail__body {
+  padding: 0 20px 22px;
+}
+
+.af-course-detail__facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0 0 20px;
+}
+
+.af-course-detail__facts > div {
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--af-cinza);
+}
+
+.af-course-detail__facts dt {
+  color: var(--af-marinho);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.af-course-detail__facts dd {
+  margin: 4px 0 0;
+  font-weight: 600;
+}
+
+.af-course-detail__body h4 {
+  margin: 0 0 8px;
+}
+
+.af-course-detail__body p:last-of-type {
+  margin-bottom: 18px;
+}
+
+.af-course-detail__body ul {
+  margin: 0 0 18px;
+  padding-left: 20px;
+}
+
+.af-course-detail__body .af-course-card__cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 0;
+}
+
+.af-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-block: 24px 48px;
+}
+
+.af-benefit-card {
+  padding: 24px;
+  border: 1px solid #e3e8ef;
+  border-radius: 12px;
+  background: var(--af-cinza);
+}
+
+.af-benefit-card__icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  background: var(--af-laranja);
+  color: var(--af-marinho);
+}
+
+.af-benefit-card__icon::before {
+  content: "";
+  width: 24px;
+  height: 24px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.af-benefit-card__icon--trainers::before {
+  background-image: url("../icons/qualified-trainer.svg");
+}
+
+.af-benefit-card__icon--certificate::before {
+  background-image: url("../icons/completion-certificate.svg");
+}
+
+.af-benefit-card__icon--support::before {
+  background-image: url("../icons/personal-support.svg");
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.af-benefit-card h3 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+
+.af-benefit-card h3.af-benefit-card__title--single-line {
+  font-size: clamp(0.8rem, 3vw, 1rem);
+  white-space: nowrap;
+}
+
+.af-benefit-card p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.af-home-cta {
+  margin-block: 36px 0;
+  padding: 30px;
+  border-radius: 12px;
+  background: var(--af-cinza);
+  text-align: center;
+}
+
+.af-home-cta h2 {
+  margin: 0 0 12px;
+  font-size: clamp(1.35rem, 2.4vw, 1.8rem);
+}
+
+.af-home-cta p {
+  max-width: 48ch;
+  margin: 0 auto 18px;
+}
+
+.af-other-areas {
+  width: min(1100px, calc(100% - 48px));
+  margin: 24px auto 36px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border: 1px solid #e3e8ef;
+  border-radius: 12px;
+  background: var(--af-cinza);
+}
+
+.af-other-areas h3,
+.af-other-areas p {
+  margin: 0 0 8px;
+}
+
+.af-info-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-bottom: 20px;
+}
+
+.af-about-section p {
+  text-align: justify;
+}
+
+.af-info-page__lead {
+  max-width: 66ch;
+  margin: 0 0 28px;
+  color: var(--af-marinho);
+  font-size: 1.15rem;
+}
+
+.af-about-section > .af-info-page__lead {
+  max-width: none;
+}
+
+.af-info-page__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 18px;
+  margin-block: 24px 36px;
+}
+
+.af-info-card {
+  padding: 22px;
+  border: 1px solid #e3e8ef;
+  border-radius: 12px;
+  background: var(--af-cinza);
+}
+
+.af-info-card h2,
+.af-info-card h3 {
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+}
+
+.af-info-card p:last-child {
+  margin-bottom: 0;
+}
+
+.af-info-card a {
+  font-weight: 700;
+}
+
+.af-info-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.af-info-page__actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: var(--af-laranja);
+  color: var(--af-marinho);
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.af-info-page__actions a:hover,
+.af-info-page__actions a:focus-visible {
+  background: var(--af-laranja-hover);
+  color: var(--af-marinho);
+}
+
+.af-contact-form-wrap {
+  margin-top: 32px;
+  padding: clamp(20px, 4vw, 32px);
+  border: 1px solid #e3e8ef;
+  border-radius: 12px;
+  background: var(--af-cinza);
+}
+
+.af-contact-form-wrap h3 {
+  margin-top: 0;
+}
+
+.af-contact-form__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 16px;
+}
+
+.af-contact-form p {
+  margin-block: 0 16px;
+}
+
+.af-contact-form label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--af-marinho);
+  font-weight: 700;
+}
+
+.af-contact-form input,
+.af-contact-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid #aeb8c7;
+  border-radius: 6px;
+  background: var(--af-branco);
+  color: var(--af-preto);
+  font: inherit;
+}
+
+.af-contact-form textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.af-contact-form__privacy {
+  color: #4b5563;
+  font-size: 0.88rem;
+}
+
+.af-contact-form__notice {
+  margin: 0 0 18px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: var(--af-branco);
+  font-weight: 700;
+}
+
+.af-contact-form__notice--success {
+  border-left: 4px solid #278348;
+  color: #165c32;
+}
+
+.af-contact-form__notice--error {
+  border-left: 4px solid #b42318;
+  color: #8f1d16;
+}
+
+.af-contact-form__trap {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.af-gallery__item {
+  max-width: 860px;
+  margin: 0;
+}
+
+.af-gallery__item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.af-gallery__item figcaption {
+  margin-top: 10px;
+  color: #4b5563;
+  font-size: 0.92rem;
+}
+
+:focus-visible {
+  outline: 3px solid var(--af-laranja-hover);
+  outline-offset: 3px;
+}
+
+@media (max-width: 1000px) {
+  .af-course-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .af-benefits-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1001px) {
+  .home .af-info-page__actions {
+    justify-content: center;
+  }
+
+  .af-course-grid,
+  .af-course-areas,
+  .af-course-catalog-heading,
+  .af-course-filter-status,
+  .af-benefits-grid,
+  #beneficios {
+    position: relative;
+    left: 50%;
+    box-sizing: border-box;
+    width: min(1100px, calc(100vw - 48px));
+    max-width: none;
+    margin-inline: 0 !important;
+    transform: translateX(-50%);
+  }
+
+  .af-course-grid--catalog > .af-course-card:last-child:nth-child(3n + 1) {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 782px) {
+  .af-header-inner {
+    width: min(100% - 32px, 1340px);
+    min-height: 82px;
+    align-items: flex-start;
+    flex-direction: column;
+    padding-block: 14px;
+  }
+
+  .af-navigation {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 10px 14px;
+  }
+
+  .af-header-full-logo {
+    width: min(200px, 48vw);
+  }
+
+  .af-other-areas {
+    width: calc(100% - 32px);
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .af-course-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .af-course-detail__facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .af-benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .af-home-cta {
+    padding: 24px 18px;
+  }
+
+  .af-info-page__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .af-whatsapp-float {
+    right: 18px;
+    bottom: 18px;
+    width: 54px;
+    height: 54px;
+  }
+
+  .af-footer__inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding-block: 42px 36px;
+  }
+
+  h1,
+  h2 {
+    text-transform: none;
+  }
+
+  .wp-block-navigation {
+    font-size: 0.95rem;
+  }
+
+  .wp-block-site-logo img,
+  .custom-logo {
+    max-height: 72px;
+  }
+
+  .wp-block-template-part header .wp-block-image img.af-header-full-logo,
+  header .wp-block-image img.af-header-full-logo {
+    width: min(200px, 42vw);
+    max-width: 100%;
+  }
+
+  .wp-block-template-part footer .wp-block-image img,
+  footer .wp-block-image img {
+    width: 180px;
+    max-width: 180px;
+  }
+
+  .wp-block-button__link,
+  .wp-element-button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .wp-block-button__link,
+  .wp-element-button {
+    transition: none;
+  }
+}
