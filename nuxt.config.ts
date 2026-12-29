@@ -10,6 +10,10 @@ export default defineNuxtConfig({
     head: {
       htmlAttrs: { lang: 'pt-AO' },
       title: 'AF Academia',
+      link: [
+        { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
+        { rel: 'shortcut icon', href: '/favicon.ico' }
+      ],
       meta: [
         { name: 'description', content: 'Formação profissional em Luanda com cursos práticos, turmas reduzidas e acompanhamento.' }
       ]
